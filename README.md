@@ -7,6 +7,11 @@ A grey cat runs through a New Year's Eve city with a letter in its mouth. Open t
 
 It is a plain static page: no build step, no server code. `index.html` is the page and `m/` holds the models, textures and motion clips. Keep them side by side.
 
+## Made by
+
+- Idea and creative direction: [Asmaa Gamal](https://github.com/AsmaaGamal30)
+- Built with [Claude](https://claude.ai)
+
 ## Run it locally
 
 Browsers block file loading when you double-click `index.html`, so use a small server:
