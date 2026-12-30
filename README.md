@@ -2,6 +2,9 @@
 
 A grey cat runs through a New Year's Eve city with a letter in its mouth. Open the letter to get one of 100 happy predictions for 2027.
 
+- **Open it:** https://asmaagamal30.github.io/cat-mail-2027/
+- **Source code:** https://github.com/AsmaaGamal30/cat-mail-2027
+
 It is a plain static page: no build step, no server code. `index.html` is the page and `m/` holds the models, textures and motion clips. Keep them side by side.
 
 ## Run it locally
